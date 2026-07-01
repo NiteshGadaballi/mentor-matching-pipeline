@@ -1,0 +1,11 @@
+# Local Secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+.venv/
+
+# Node dependencies & builds
+frontend/node_modules/
+frontend/dist/
